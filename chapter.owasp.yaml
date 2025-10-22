@@ -1,0 +1,33 @@
+leaders:
+  - name: Sevde Gul Turk
+    email: sevde.gulturk@owasp.org
+    github: SevdeGul
+  - name: Furkan Ozturk
+    email: furkan.ozturk@owasp.org
+    github: furk4n0zturk
+  - name: Resul Bozburun
+    email: resul.bozburun@owasp.org
+    github: rbozburun
+  - name: Enis Karaarslan
+    email: enis.karaarslan@owasp.org
+  - name: Abdullah Can Öz
+    email: Abdullah.Oz@owasp.org
+    github: CanOzSec
+location:
+  country: Turkey
+  country_code: TR
+  region: Muğla Province
+  city: Mugla
+  latitude: 37.21573737520613
+  longitude: 28.363952781949976
+meetup_group: owasp-mugla-university-student-chapter
+name: OWASP Mugla University - Student Chapter
+repositories:
+  - name: www-chapter-mugla-university
+    url: https://github.com/OWASP/www-chapter-mugla-university
+    description: OWASP Foundation Web Repository
+tags:
+  - owaspmsku
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-mugla-university
